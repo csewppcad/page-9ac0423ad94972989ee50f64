@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "80625ad5749c1bdfc8d2fddf",
+  "owner": "csewppcad",
+  "repo": "page-9ac0423ad94972989ee50f64",
+  "title": "DEC",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9ac0423ad94972989ee50f64",
+      "a": "DEC",
+      "b": "稳定全球clash加速器",
+      "entity": "DEC",
+      "brand": "DEC",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "cff1ff2f475524024b89d941dfc2084a5fbdd0f36774344ed0efec3ae9eb395e",
+      "content": {
+        "primary_entity": "DEC",
+        "keyword1": "DEC",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "从客户端选择到订阅配置，DEC 提供适配多平台的实用指引，覆盖常见桌面与移动设备。",
+          "AI_CLIENTS_TITLE": "客户端选择与配置",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选择合适套餐，按客户端说明完成订阅配置。",
+          "AI_CLOSING_TITLE": "选对套餐，用好 DEC",
+          "AI_DESCRIPTION": "，DEC 专注为跨境访问场景提供稳定的网络加速服务，支持 Clash 等常用客户端导入订阅。基础版适合个人轻度使用，旗舰版覆盖流媒体与游戏加速需求，团队版面向多设备高流量协作。所有套餐均按月或按年计费，按年付可节省约两个月费用，设备数量与流量阶梯清晰，方便对照选择。",
+          "AI_FEATURES_INTRO": "从套餐额度、设备数量和订阅周期三个角度梳理 DEC 的实用特点。",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURE_TEXT_1": "基础版含 100GB 流量和 3 台设备，旗舰版提升至 300GB 和 5 台设备，团队版可达 1000GB 和 20 台设备，按需选择即可。",
+          "AI_FEATURE_TEXT_2": "支持主流 Clash 客户端，覆盖 Windows、macOS、Android 和 iOS 等常用系统，可参考对应客户端文档完成订阅导入。",
+          "AI_FEATURE_TEXT_3": "月度订阅灵活，按年付更划算，例如基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用可优先考虑年付方案。",
+          "AI_FEATURE_TITLE_1": "套餐阶梯清晰",
+          "AI_FEATURE_TITLE_2": "多端客户端支持",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "三步完成 DEC 服务选择与订阅配置，从确定套餐到客户端导入，流程简洁清晰。",
+          "AI_GUIDE_TITLE": "使用流程指引",
+          "AI_HERO_INTRO": "DEC 面向需要稳定跨境访问的用户，提供 Clash 订阅式网络加速服务。从基础版到团队版，流量、设备数量与节点类型逐级提升，可按日常使用强度选择合适套餐。",
+          "AI_HERO_SUBTITLE": "DEC 稳定加速服务",
+          "AI_HIGHLIGHT_1": "多档套餐对应不同流量与设备需求",
+          "AI_HIGHLIGHT_2": "支持 Clash 订阅导入与多平台使用",
+          "AI_HIGHLIGHT_3": "年付方案节省约两个月费用",
+          "AI_PLANS_INTRO": "基础版、旗舰版和团队版覆盖从个人到团队的不同使用强度，按流量、设备数量和节点类型对比后选择即可。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据日常流量和设备数量评估需求，个人轻度使用可选基础版，有流媒体和游戏需求可选旗舰版，多设备高流量团队可选团队版。",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的设备数量和流量额度，查看是否满足当前使用的操作系统和客户端版本要求。",
+          "AI_STEP_TEXT_3": "安装对应 Clash 客户端，参考客户端文档导入 DEC 订阅链接，完成节点选择与连接配置。",
+          "AI_STEP_TITLE_1": "选择合适套餐",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TITLE_3": "导入订阅并配置",
+          "AI_VISUAL_TITLE": "DEC 稳定加速服务",
+          "AI_FAQ_ANSWER_1": "基础版支持3台设备，旗舰版支持5台，团队版支持20台。设备数量按同时在线计算，可以根据手机、电脑、平板的数量选择合适套餐。",
+          "AI_FAQ_ANSWER_2": "主要根据每月流量和同时在线设备数选择。100GB以内选基础版，300GB左右选旗舰版，需要1000GB或多人共享选团队版。",
+          "AI_FAQ_ANSWER_3": "年付比月付更划算。基础版年付150元，旗舰版年付350元，团队版年付850元，适合长期使用的用户。",
+          "AI_FAQ_ANSWER_4": "获取订阅后，在所选客户端中导入订阅地址，更新节点列表并选择线路连接。具体操作可参照对应客户端的配置文档。",
+          "AI_FAQ_ANSWER_5": "旗舰版含IPLC专线，针对游戏加速优化，并提供7x24优先工单支持；团队版提供VIP专属高带宽节点与专属客户经理。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐可以同时登录几台设备？",
+          "AI_FAQ_QUESTION_2": "如何判断自己该选哪个套餐？",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_4": "订阅导入后怎么连接使用？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版有哪些额外权益？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--kelecloud-yi5p512l.com",
+    "host": "xn--kelecloud-yi5p512l.com"
+  },
+  "file_hashes": {
+    "index.html": "ecf3055f49aa9dd88a27df46d6820840fc17d0421a1992b3661f349f71ed7367",
+    "sitemap.xml": "4e225df36f39a0af25fb29a4f48d89a4ccde04ebbd19aa71883782971620a176",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "aec6d2f6f780482b26817f4188268816a123b8ade4682de2f60dc17390389bdc",
+    "robots.txt": "3df29769fc63e533f211492849dd9f135294d888b9923e7c52f8ffb9c8664e41",
+    "7be2a6ff7c86e5f4a4085ad092e40473.txt": "da9269418dc2c33a81c29e266a2dd4c76769e6d637b2d64ecb6786033e3dc4df"
+  },
+  "revision": "81d4f310932824bc75e9562fb972f47d58276ac76c92067259304bb47e00cece"
+}
